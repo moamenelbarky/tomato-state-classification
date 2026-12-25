@@ -1,4 +1,0 @@
-,images,accuracy,macro_f1
-all validation,706,0.9306,0.9235
-with near copy,88,0.9659,0.9519
-without near copy,618,0.9256,0.9198
