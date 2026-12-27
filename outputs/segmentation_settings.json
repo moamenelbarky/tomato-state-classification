@@ -1,7 +1,0 @@
-{
-  "method": "otsu",
-  "mask_folder": "..\\outputs\\masks_otsu",
-  "smoothing": "gaussian",
-  "kernel_size": 5,
-  "morphological_post_processing": false
-}

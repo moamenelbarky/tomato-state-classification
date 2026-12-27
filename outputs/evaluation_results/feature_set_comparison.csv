@@ -1,8 +1,0 @@
-,accuracy,f1_macro,f1_std,features
-shape,0.5525,0.5223,0.0084,5
-chain code,0.4435,0.4171,0.0114,8
-color,0.9228,0.9142,0.0102,18
-texture,0.7251,0.7204,0.0128,8
-color + texture,0.94,0.9367,0.0076,26
-shape + color + texture,0.9514,0.9457,0.0084,31
-all features,0.9513,0.9453,0.0092,39
